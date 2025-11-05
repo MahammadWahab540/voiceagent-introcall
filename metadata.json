@@ -1,0 +1,7 @@
+{
+  "name": "Maya AI Onboarding Agent",
+  "description": "An interactive, voice-driven onboarding assistant to guide new users through their initial setup process using Gemini's real-time conversational capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
